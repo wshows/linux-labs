@@ -8,7 +8,7 @@ Environment: macOS host, UTM (Apple Virtualization), Ubuntu Server LTS
 - Practiced using snapshots before major changes
   
 ### 3. SSH key authentication
-- Used Ed25519 key pair on Mac w/ passphrase: ssh-keygen -t ed25519
+- Used Ed25519 key pair on Mac with passphrase: ssh-keygen -t ed25519
 - Installed public key on server with ssh-copy-id, appends to ~/.ssh/authorized_keys
 - This set up does not allow for brute force guessing, the private key stays on the device
 
