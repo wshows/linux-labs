@@ -39,6 +39,7 @@ LoginGraceTime 30
 ## SSH Hardening File Breakdown
 
 | setting | purpose |
+|---|---|
 | `PasswordAuthentication no` | uses key only |
 | `KbdInteractiveAuthentication no` | closes prompt route |
 | `PermitRootLogin no` | no direct root login |
