@@ -1,0 +1,10 @@
+# macOS clutter
+.DS_Store
+
+# Keys and secrets: never commit
+*.pem
+*.key
+id_*
+!id_*.pub
+.env
+.vault_pass*
